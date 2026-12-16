@@ -50,9 +50,13 @@ non streaming request is cut off after about 270 seconds with no response
 at all. Streaming keeps tokens flowing so the connection stays alive, and
 progress lines show chunks and characters received while it runs.
 
+## Audited: Euler Vault Kit
+
+This repo ships a real audit of the Euler Vault Kit source (62 Solidity files, 76,727 tokens, one Savant request). The full report is in audit-euler-vault-kit.md. Savant mapped every auth path and money path, found 5 asymmetries, and ranked 4 findings. The top finding is a zero repay liquidation that can seize collateral while repaying nothing, rated High/Critical, with a proof of concept sketch and the exact lines to confirm it. The other findings are an IRMSynth rate anyone can mutate (Medium/Low), a withdraw/redeem path that skips special owner checks (Low), and initialization that never validates the oracle or unit of account (Low).
+
 ## Proof this ran
 
-This is a real Savant call, not a mock. On 16 Dec 2026 the tool sent one streaming request to subq-savant-1.4 with the whole Nado core/contracts pack, 52 Solidity files, 100,014 tokens. It ran 784 seconds and came back with the report in audit-nado-contracts.md. Usage: 103,001 prompt tokens (102,912 cached), 53,946 completion tokens (47,837 reasoning), 156,947 total. The full terminal recording is in demo_terminal_recording.typescript, and the screenshot is demo-screenshot.png. To reproduce it, export SUBQ_API_KEY and run python3 xray.py on the same repo.
+This is a real Savant call, not a mock. On 16 Dec 2026 the tool sent one streaming request to subq-savant-1.4 with the whole Euler Vault Kit src pack, 62 Solidity files, 76,727 tokens. It ran 959 seconds and came back with the report in audit-euler-vault-kit.md. Usage: 78,203 prompt tokens (0 cached), 51,513 completion tokens (47,304 reasoning), 129,716 total. The full terminal recording is in demo_terminal_recording.typescript, and the screenshot is demo-screenshot.png. To reproduce it, export SUBQ_API_KEY and run python3 xray.py on the same repo.
 
 ## Built by
 
