@@ -60,7 +60,4 @@ This is a real Savant call, not a mock. On 16 Dec 2026 the tool sent one streami
 
 ## Built by
 
-Ferdiannsy, a bug bounty hunter focused on smart contract security. The
-audit questions come from real bounty work, where the expensive mistakes
-are parallel paths that skip a check and absence claims made from partial
-reading.
+Ferdiannsy, a Web3 enthusiast. The audit questions come from reading real contracts, where the expensive mistakes are parallel paths that skip a check and absence claims made from partial reading.
