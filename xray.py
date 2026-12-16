@@ -102,11 +102,11 @@ def call_savant(prompt, repo_text, model, reasoning_effort="high"):
         headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"},
     )
     # Stream the answer: a full-repo audit takes minutes to reason, and a
-    # non-streaming request is cut off after ~270s with no response at all.
+    # non streaming request is cut off after ~270s with no response at all.
     # Streaming keeps tokens flowing so the connection stays alive, and the
     # partial answer is visible as it arrives. A chunk can carry an empty
     # choices list (for example the final usage chunk), so never index it
-    # blindly. On any mid-stream failure the accumulated answer is returned
+    # blindly. On any mid stream failure the accumulated answer is returned
     # instead of crashing, so the report is still written.
     import time
     started = time.time()
@@ -162,7 +162,7 @@ def main():
     ap.add_argument("--out", default="report.md")
     ap.add_argument("--model", default="subq-savant-1.4")
     ap.add_argument("--reasoning-effort", default="high", choices=["low", "high", "max"],
-                    help="Savant reasoning effort. Use low for large repos: high effort can outlast the gateway response window (two high-effort runs on a 100k-token repo were cut at ~270s), low finishes in minutes.")
+                    help="Savant reasoning effort. Use low for large repos: high effort can outlast the gateway response window (two high effort runs on a 100k token repo were cut at ~270s), low finishes in minutes.")
     ap.add_argument("--max-mb", type=float, default=12.0, help="packing budget, roughly 3M tokens")
     ap.add_argument("--dry-run", action="store_true", help="pack and report stats without calling Savant")
     args = ap.parse_args()

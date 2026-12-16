@@ -1,0 +1,209 @@
+Script started on 2026-12-16 03:09:08+00:00 [COMMAND="python3 /tmp/run_xray_audit.py" <not executed on terminal>]
+{
+  "repo": "/home/hatch/workspace/nado-poc-repo/core/contracts",
+  "files_included": 52,
+  "bytes": 336259,
+  "estimated_tokens": 100014,
+  "context_window_tokens": 4194304,
+  "fits_one_request": true,
+  "signal_hits": {
+    "auth": 220,
+    "money": 239,
+    "external": 8
+  },
+  "skipped": []
+}
+[6s] streamed 100 chunks, 0 answer chars, 0 reasoning chars so far
+[10s] streamed 200 chunks, 0 answer chars, 0 reasoning chars so far
+[16s] streamed 300 chunks, 0 answer chars, 0 reasoning chars so far
+[20s] streamed 400 chunks, 0 answer chars, 0 reasoning chars so far
+[22s] streamed 500 chunks, 0 answer chars, 0 reasoning chars so far
+[26s] streamed 600 chunks, 0 answer chars, 0 reasoning chars so far
+[29s] streamed 700 chunks, 0 answer chars, 0 reasoning chars so far
+[33s] streamed 800 chunks, 0 answer chars, 0 reasoning chars so far
+[37s] streamed 900 chunks, 0 answer chars, 0 reasoning chars so far
+[40s] streamed 1000 chunks, 0 answer chars, 0 reasoning chars so far
+[43s] streamed 1100 chunks, 0 answer chars, 0 reasoning chars so far
+[46s] streamed 1200 chunks, 0 answer chars, 0 reasoning chars so far
+[49s] streamed 1300 chunks, 0 answer chars, 0 reasoning chars so far
+[55s] streamed 1400 chunks, 0 answer chars, 0 reasoning chars so far
+[58s] streamed 1500 chunks, 0 answer chars, 0 reasoning chars so far
+[61s] streamed 1600 chunks, 0 answer chars, 0 reasoning chars so far
+[64s] streamed 1700 chunks, 0 answer chars, 0 reasoning chars so far
+[67s] streamed 1800 chunks, 0 answer chars, 0 reasoning chars so far
+[71s] streamed 1900 chunks, 0 answer chars, 0 reasoning chars so far
+[76s] streamed 2000 chunks, 0 answer chars, 0 reasoning chars so far
+[79s] streamed 2100 chunks, 0 answer chars, 0 reasoning chars so far
+[82s] streamed 2200 chunks, 0 answer chars, 0 reasoning chars so far
+[87s] streamed 2300 chunks, 0 answer chars, 0 reasoning chars so far
+[90s] streamed 2400 chunks, 0 answer chars, 0 reasoning chars so far
+[93s] streamed 2500 chunks, 0 answer chars, 0 reasoning chars so far
+[99s] streamed 2600 chunks, 0 answer chars, 0 reasoning chars so far
+[103s] streamed 2700 chunks, 0 answer chars, 0 reasoning chars so far
+[106s] streamed 2800 chunks, 0 answer chars, 0 reasoning chars so far
+[109s] streamed 2900 chunks, 0 answer chars, 0 reasoning chars so far
+[112s] streamed 3000 chunks, 0 answer chars, 0 reasoning chars so far
+[117s] streamed 3100 chunks, 0 answer chars, 0 reasoning chars so far
+[120s] streamed 3200 chunks, 0 answer chars, 0 reasoning chars so far
+[123s] streamed 3300 chunks, 0 answer chars, 0 reasoning chars so far
+[125s] streamed 3400 chunks, 0 answer chars, 0 reasoning chars so far
+[131s] streamed 3500 chunks, 0 answer chars, 0 reasoning chars so far
+[135s] streamed 3600 chunks, 0 answer chars, 0 reasoning chars so far
+[138s] streamed 3700 chunks, 0 answer chars, 0 reasoning chars so far
+[143s] streamed 3800 chunks, 0 answer chars, 0 reasoning chars so far
+[146s] streamed 3900 chunks, 0 answer chars, 0 reasoning chars so far
+[149s] streamed 4000 chunks, 0 answer chars, 0 reasoning chars so far
+[152s] streamed 4100 chunks, 0 answer chars, 0 reasoning chars so far
+[160s] streamed 4200 chunks, 0 answer chars, 0 reasoning chars so far
+[164s] streamed 4300 chunks, 0 answer chars, 0 reasoning chars so far
+[167s] streamed 4400 chunks, 0 answer chars, 0 reasoning chars so far
+[170s] streamed 4500 chunks, 0 answer chars, 0 reasoning chars so far
+[174s] streamed 4600 chunks, 0 answer chars, 0 reasoning chars so far
+[176s] streamed 4700 chunks, 0 answer chars, 0 reasoning chars so far
+[179s] streamed 4800 chunks, 0 answer chars, 0 reasoning chars so far
+[183s] streamed 4900 chunks, 0 answer chars, 0 reasoning chars so far
+[186s] streamed 5000 chunks, 0 answer chars, 0 reasoning chars so far
+[189s] streamed 5100 chunks, 0 answer chars, 0 reasoning chars so far
+[191s] streamed 5200 chunks, 0 answer chars, 0 reasoning chars so far
+[195s] streamed 5300 chunks, 0 answer chars, 0 reasoning chars so far
+[200s] streamed 5400 chunks, 0 answer chars, 0 reasoning chars so far
+[202s] streamed 5500 chunks, 0 answer chars, 0 reasoning chars so far
+[205s] streamed 5600 chunks, 0 answer chars, 0 reasoning chars so far
+[209s] streamed 5700 chunks, 0 answer chars, 0 reasoning chars so far
+[215s] streamed 5800 chunks, 0 answer chars, 0 reasoning chars so far
+[217s] streamed 5900 chunks, 0 answer chars, 0 reasoning chars so far
+[221s] streamed 6000 chunks, 0 answer chars, 0 reasoning chars so far
+[224s] streamed 6100 chunks, 0 answer chars, 0 reasoning chars so far
+[227s] streamed 6200 chunks, 0 answer chars, 0 reasoning chars so far
+[232s] streamed 6300 chunks, 0 answer chars, 0 reasoning chars so far
+[236s] streamed 6400 chunks, 0 answer chars, 0 reasoning chars so far
+[239s] streamed 6500 chunks, 0 answer chars, 0 reasoning chars so far
+[244s] streamed 6600 chunks, 0 answer chars, 0 reasoning chars so far
+[247s] streamed 6700 chunks, 0 answer chars, 0 reasoning chars so far
+[250s] streamed 6800 chunks, 0 answer chars, 0 reasoning chars so far
+[255s] streamed 6900 chunks, 0 answer chars, 0 reasoning chars so far
+[261s] streamed 7000 chunks, 0 answer chars, 0 reasoning chars so far
+[265s] streamed 7100 chunks, 0 answer chars, 0 reasoning chars so far
+[268s] streamed 7200 chunks, 0 answer chars, 0 reasoning chars so far
+[272s] streamed 7300 chunks, 0 answer chars, 0 reasoning chars so far
+[275s] streamed 7400 chunks, 0 answer chars, 0 reasoning chars so far
+[281s] streamed 7500 chunks, 0 answer chars, 0 reasoning chars so far
+[286s] streamed 7600 chunks, 0 answer chars, 0 reasoning chars so far
+[289s] streamed 7700 chunks, 0 answer chars, 0 reasoning chars so far
+[293s] streamed 7800 chunks, 0 answer chars, 0 reasoning chars so far
+[296s] streamed 7900 chunks, 0 answer chars, 0 reasoning chars so far
+[302s] streamed 8000 chunks, 0 answer chars, 0 reasoning chars so far
+[306s] streamed 8100 chunks, 0 answer chars, 0 reasoning chars so far
+[309s] streamed 8200 chunks, 0 answer chars, 0 reasoning chars so far
+[315s] streamed 8300 chunks, 0 answer chars, 0 reasoning chars so far
+[319s] streamed 8400 chunks, 0 answer chars, 0 reasoning chars so far
+[323s] streamed 8500 chunks, 0 answer chars, 0 reasoning chars so far
+[326s] streamed 8600 chunks, 0 answer chars, 0 reasoning chars so far
+[330s] streamed 8700 chunks, 0 answer chars, 0 reasoning chars so far
+[333s] streamed 8800 chunks, 0 answer chars, 0 reasoning chars so far
+[338s] streamed 8900 chunks, 0 answer chars, 0 reasoning chars so far
+[342s] streamed 9000 chunks, 0 answer chars, 0 reasoning chars so far
+[346s] streamed 9100 chunks, 0 answer chars, 0 reasoning chars so far
+[350s] streamed 9200 chunks, 0 answer chars, 0 reasoning chars so far
+[354s] streamed 9300 chunks, 0 answer chars, 0 reasoning chars so far
+[358s] streamed 9400 chunks, 0 answer chars, 0 reasoning chars so far
+[362s] streamed 9500 chunks, 0 answer chars, 0 reasoning chars so far
+[366s] streamed 9600 chunks, 0 answer chars, 0 reasoning chars so far
+[372s] streamed 9700 chunks, 0 answer chars, 0 reasoning chars so far
+[376s] streamed 9800 chunks, 0 answer chars, 0 reasoning chars so far
+[380s] streamed 9900 chunks, 0 answer chars, 0 reasoning chars so far
+[385s] streamed 10000 chunks, 0 answer chars, 0 reasoning chars so far
+[390s] streamed 10100 chunks, 0 answer chars, 0 reasoning chars so far
+[392s] streamed 10200 chunks, 0 answer chars, 0 reasoning chars so far
+[396s] streamed 10300 chunks, 0 answer chars, 0 reasoning chars so far
+[401s] streamed 10400 chunks, 0 answer chars, 0 reasoning chars so far
+[407s] streamed 10500 chunks, 0 answer chars, 0 reasoning chars so far
+[410s] streamed 10600 chunks, 0 answer chars, 0 reasoning chars so far
+[417s] streamed 10700 chunks, 0 answer chars, 0 reasoning chars so far
+[421s] streamed 10800 chunks, 0 answer chars, 0 reasoning chars so far
+[424s] streamed 10900 chunks, 0 answer chars, 0 reasoning chars so far
+[430s] streamed 11000 chunks, 0 answer chars, 0 reasoning chars so far
+[434s] streamed 11100 chunks, 0 answer chars, 0 reasoning chars so far
+[438s] streamed 11200 chunks, 0 answer chars, 0 reasoning chars so far
+[443s] streamed 11300 chunks, 0 answer chars, 0 reasoning chars so far
+[447s] streamed 11400 chunks, 0 answer chars, 0 reasoning chars so far
+[453s] streamed 11500 chunks, 0 answer chars, 0 reasoning chars so far
+[459s] streamed 11600 chunks, 0 answer chars, 0 reasoning chars so far
+[462s] streamed 11700 chunks, 0 answer chars, 0 reasoning chars so far
+[465s] streamed 11800 chunks, 0 answer chars, 0 reasoning chars so far
+[468s] streamed 11900 chunks, 0 answer chars, 0 reasoning chars so far
+[475s] streamed 12000 chunks, 0 answer chars, 0 reasoning chars so far
+[479s] streamed 12100 chunks, 0 answer chars, 0 reasoning chars so far
+[483s] streamed 12200 chunks, 0 answer chars, 0 reasoning chars so far
+[486s] streamed 12300 chunks, 0 answer chars, 0 reasoning chars so far
+[490s] streamed 12400 chunks, 0 answer chars, 0 reasoning chars so far
+[495s] streamed 12500 chunks, 0 answer chars, 0 reasoning chars so far
+[498s] streamed 12600 chunks, 0 answer chars, 0 reasoning chars so far
+[502s] streamed 12700 chunks, 0 answer chars, 0 reasoning chars so far
+[508s] streamed 12800 chunks, 0 answer chars, 0 reasoning chars so far
+[510s] streamed 12900 chunks, 0 answer chars, 0 reasoning chars so far
+[514s] streamed 13000 chunks, 0 answer chars, 0 reasoning chars so far
+[518s] streamed 13100 chunks, 0 answer chars, 0 reasoning chars so far
+[524s] streamed 13200 chunks, 0 answer chars, 0 reasoning chars so far
+[530s] streamed 13300 chunks, 0 answer chars, 0 reasoning chars so far
+[533s] streamed 13400 chunks, 0 answer chars, 0 reasoning chars so far
+[537s] streamed 13500 chunks, 0 answer chars, 0 reasoning chars so far
+[541s] streamed 13600 chunks, 0 answer chars, 0 reasoning chars so far
+[544s] streamed 13700 chunks, 0 answer chars, 0 reasoning chars so far
+[548s] streamed 13800 chunks, 0 answer chars, 0 reasoning chars so far
+[552s] streamed 13900 chunks, 0 answer chars, 0 reasoning chars so far
+[556s] streamed 14000 chunks, 0 answer chars, 0 reasoning chars so far
+[562s] streamed 14100 chunks, 0 answer chars, 0 reasoning chars so far
+[565s] streamed 14200 chunks, 0 answer chars, 0 reasoning chars so far
+[571s] streamed 14300 chunks, 0 answer chars, 0 reasoning chars so far
+[575s] streamed 14400 chunks, 0 answer chars, 0 reasoning chars so far
+[580s] streamed 14500 chunks, 0 answer chars, 0 reasoning chars so far
+[586s] streamed 14600 chunks, 0 answer chars, 0 reasoning chars so far
+[589s] streamed 14700 chunks, 0 answer chars, 0 reasoning chars so far
+[592s] streamed 14800 chunks, 0 answer chars, 0 reasoning chars so far
+[599s] streamed 14900 chunks, 0 answer chars, 0 reasoning chars so far
+[601s] streamed 15000 chunks, 0 answer chars, 0 reasoning chars so far
+[605s] streamed 15100 chunks, 0 answer chars, 0 reasoning chars so far
+[612s] streamed 15200 chunks, 0 answer chars, 0 reasoning chars so far
+[615s] streamed 15300 chunks, 0 answer chars, 0 reasoning chars so far
+[621s] streamed 15400 chunks, 0 answer chars, 0 reasoning chars so far
+[627s] streamed 15500 chunks, 0 answer chars, 0 reasoning chars so far
+[632s] streamed 15600 chunks, 0 answer chars, 0 reasoning chars so far
+[636s] streamed 15700 chunks, 0 answer chars, 0 reasoning chars so far
+[640s] streamed 15800 chunks, 0 answer chars, 0 reasoning chars so far
+[647s] streamed 15900 chunks, 0 answer chars, 0 reasoning chars so far
+[650s] streamed 16000 chunks, 0 answer chars, 0 reasoning chars so far
+[653s] streamed 16100 chunks, 0 answer chars, 0 reasoning chars so far
+[657s] streamed 16200 chunks, 0 answer chars, 0 reasoning chars so far
+[662s] streamed 16300 chunks, 0 answer chars, 0 reasoning chars so far
+[666s] streamed 16400 chunks, 0 answer chars, 0 reasoning chars so far
+[670s] streamed 16500 chunks, 0 answer chars, 0 reasoning chars so far
+[673s] streamed 16600 chunks, 0 answer chars, 0 reasoning chars so far
+[679s] streamed 16700 chunks, 0 answer chars, 0 reasoning chars so far
+[682s] streamed 16800 chunks, 0 answer chars, 0 reasoning chars so far
+[687s] streamed 16900 chunks, 0 answer chars, 0 reasoning chars so far
+[691s] streamed 17000 chunks, 0 answer chars, 0 reasoning chars so far
+[697s] streamed 17100 chunks, 0 answer chars, 0 reasoning chars so far
+[701s] streamed 17200 chunks, 767 answer chars, 0 reasoning chars so far
+[705s] streamed 17300 chunks, 2101 answer chars, 0 reasoning chars so far
+[709s] streamed 17400 chunks, 3076 answer chars, 0 reasoning chars so far
+[714s] streamed 17500 chunks, 4020 answer chars, 0 reasoning chars so far
+[721s] streamed 17600 chunks, 5287 answer chars, 0 reasoning chars so far
+[724s] streamed 17700 chunks, 6176 answer chars, 0 reasoning chars so far
+[727s] streamed 17800 chunks, 7062 answer chars, 0 reasoning chars so far
+[733s] streamed 17900 chunks, 8374 answer chars, 0 reasoning chars so far
+[740s] streamed 18000 chunks, 9474 answer chars, 0 reasoning chars so far
+[743s] streamed 18100 chunks, 10416 answer chars, 0 reasoning chars so far
+[748s] streamed 18200 chunks, 11679 answer chars, 0 reasoning chars so far
+[753s] streamed 18300 chunks, 12853 answer chars, 0 reasoning chars so far
+[757s] streamed 18400 chunks, 13998 answer chars, 0 reasoning chars so far
+[760s] streamed 18500 chunks, 15110 answer chars, 0 reasoning chars so far
+[768s] streamed 18600 chunks, 17091 answer chars, 0 reasoning chars so far
+[774s] streamed 18700 chunks, 18266 answer chars, 0 reasoning chars so far
+[778s] streamed 18800 chunks, 19541 answer chars, 0 reasoning chars so far
+[782s] streamed 18900 chunks, 20517 answer chars, 0 reasoning chars so far
+[784s] stream done, 18945 chunks, 20891 answer chars, 0 reasoning chars
+usage: {"prompt_tokens": 103001, "completion_tokens": 53946, "total_tokens": 156947, "prompt_tokens_details": {"cached_tokens": 102912}, "completion_tokens_details": {"reasoning_tokens": 47837}}
+wrote /home/hatch/workspace/contextmaxxing-repo-xray/audit-nado-contracts.md
+
+Script done on 2026-12-16 03:22:12+00:00 [COMMAND_EXIT_CODE="0"]
